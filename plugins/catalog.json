@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "lava-graph",
+      "name": "Граф",
+      "version": "1.7.1",
+      "description": "Граф связей заметок: сила притяжения, перетаскивание узлов, щипок для масштаба, связи по тегам.",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-graph.zip"
+    },
+    {
+      "id": "lava-shift",
+      "name": "График смен",
+      "version": "1.0.1",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-shift.zip",
+      "description": "Бесплатный трекер смен на основе Varka 2.3.0: календарь, день/ночь, доплаты, итоги и журнал. Данные хранятся в Lava."
+    },
+    {
+      "id": "lava-reader",
+      "name": "Читалка",
+      "version": "1.0.2",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-reader.zip",
+      "description": "Читает заметки Lava как книгу: главы, шрифт, тема, яркость, содержание и прогресс чтения."
+    },
+    {
+      "id": "lava-vibe",
+      "name": "Сделай вайбово",
+      "version": "1.0.3",
+      "description": "Офлайн-карточка настроения из активной заметки: 4 настроения, 1–2 строки цитаты. Без ИИ, сети и без изменения заметок.",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-vibe.zip"
+    }
+  ]
+}
