@@ -9,7 +9,9 @@
       "pricing": "free",
       "available": true,
       "zip": "./plugins/lava-graph.zip",
-      "screenshot": "./plugins/previews/lava-graph.webp"
+      "screenshot": "./plugins/previews/lava-graph.webp",
+      "sha256": "78b231b85ab24f1bece94f6f1794d970c17b3856fa8e045f5f07e5a82aca6ffb",
+      "size": 12817
     },
     {
       "id": "lava-shift",
@@ -19,7 +21,9 @@
       "available": true,
       "zip": "./plugins/lava-shift.zip",
       "screenshot": "./plugins/previews/lava-shift.webp",
-      "description": "Бесплатный трекер смен на основе Varka 2.3.0: календарь, день/ночь, доплаты, итоги и журнал. Данные хранятся в Lava."
+      "description": "Бесплатный трекер смен на основе Varka 2.3.0: календарь, день/ночь, доплаты, итоги и журнал. Данные хранятся в Lava.",
+      "sha256": "9861d8f9389f0203adeef85460f8cd641c245b74752bda4a69962dd98cba824e",
+      "size": 16251
     },
     {
       "id": "lava-reader",
@@ -29,7 +33,9 @@
       "available": true,
       "zip": "./plugins/lava-reader.zip",
       "screenshot": "./plugins/previews/lava-reader.webp",
-      "description": "Читает заметки Lava как книгу: главы, шрифт, тема, яркость, содержание и прогресс чтения."
+      "description": "Читает заметки Lava как книгу: главы, шрифт, тема, яркость, содержание и прогресс чтения.",
+      "sha256": "c008b7f0c45d6a49358e777e6ba9cc0a72d1a19f98f92af51dbc545c19e7571b",
+      "size": 9154
     },
     {
       "id": "lava-vibe",
@@ -39,7 +45,9 @@
       "pricing": "free",
       "available": true,
       "zip": "./plugins/lava-vibe.zip",
-      "screenshot": "./plugins/previews/lava-vibe.webp"
+      "screenshot": "./plugins/previews/lava-vibe.webp",
+      "sha256": "79f26b605d30c765ab9a3993f1ee6e18adb767d3e72686f1f1d6ff2acf860288",
+      "size": 4742
     },
     {
       "id": "lava-iconize",
@@ -49,7 +57,9 @@
       "pricing": "free",
       "available": true,
       "zip": "./plugins/lava-iconize.zip",
-      "screenshot": "./plugins/previews/lava-iconize.webp"
+      "screenshot": "./plugins/previews/lava-iconize.webp",
+      "sha256": "51b7494a447673463c547498cad17b3bf4f7a02e09f876eccf4df99902a195a9",
+      "size": 70705
     },
     {
       "id": "video-player",
