@@ -42,6 +42,16 @@
       "screenshot": "./plugins/previews/lava-vibe.webp"
     },
     {
+      "id": "lava-iconize",
+      "name": "Иконайз",
+      "version": "2.0.0",
+      "description": "Линейные иконки Lucide для заметок и папок: аккуратное визуальное оглавление, поиск и быстрый переход.",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-iconize.zip",
+      "screenshot": "./plugins/previews/lava-iconize.webp"
+    },
+    {
       "id": "video-player",
       "name": "Видео",
       "version": "1.0.0",
