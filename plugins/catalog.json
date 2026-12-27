@@ -44,8 +44,8 @@
     {
       "id": "lava-iconize",
       "name": "Иконайз",
-      "version": "2.0.0",
-      "description": "Линейные иконки Lucide для заметок и папок: аккуратное визуальное оглавление, поиск и быстрый переход.",
+      "version": "2.1.0",
+      "description": "Монохромные иконки Lucide и Icon Brew для заметок и папок: поиск по иконкам, свойство icon: во frontmatter, без цветных обложек.",
       "pricing": "free",
       "available": true,
       "zip": "./plugins/lava-iconize.zip",
