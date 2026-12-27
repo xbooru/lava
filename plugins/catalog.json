@@ -8,7 +8,8 @@
       "description": "Граф связей заметок: сила притяжения, перетаскивание узлов, щипок для масштаба, связи по тегам.",
       "pricing": "free",
       "available": true,
-      "zip": "./plugins/lava-graph.zip"
+      "zip": "./plugins/lava-graph.zip",
+      "screenshot": "./plugins/previews/lava-graph.webp"
     },
     {
       "id": "lava-shift",
@@ -17,6 +18,7 @@
       "pricing": "free",
       "available": true,
       "zip": "./plugins/lava-shift.zip",
+      "screenshot": "./plugins/previews/lava-shift.webp",
       "description": "Бесплатный трекер смен на основе Varka 2.3.0: календарь, день/ночь, доплаты, итоги и журнал. Данные хранятся в Lava."
     },
     {
@@ -26,6 +28,7 @@
       "pricing": "free",
       "available": true,
       "zip": "./plugins/lava-reader.zip",
+      "screenshot": "./plugins/previews/lava-reader.webp",
       "description": "Читает заметки Lava как книгу: главы, шрифт, тема, яркость, содержание и прогресс чтения."
     },
     {
@@ -35,7 +38,18 @@
       "description": "Офлайн-карточка настроения из активной заметки: 4 настроения, 1–2 строки цитаты. Без ИИ, сети и без изменения заметок.",
       "pricing": "free",
       "available": true,
-      "zip": "./plugins/lava-vibe.zip"
+      "zip": "./plugins/lava-vibe.zip",
+      "screenshot": "./plugins/previews/lava-vibe.webp"
+    },
+    {
+      "id": "video-player",
+      "name": "Видео",
+      "version": "1.0.0",
+      "description": "Видеоплеер: один плеер на все видео заметки, свайпы вверх/вниз, звук и только кнопка play/pause в центре.",
+      "pricing": "paid",
+      "available": false,
+      "zip": "",
+      "screenshot": "./plugins/previews/video-player.webp"
     }
   ]
 }
